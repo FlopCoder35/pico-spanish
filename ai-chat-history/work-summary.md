@@ -12,3 +12,28 @@ This English summary records the main requests, decisions and verification steps
 | 6. Prepare delivery | Push the project to GitHub, provide an English process summary and document the remaining deployment steps. | The assistant prepared a private submission repository, a Render Blueprint, a demo login, a deployment smoke test and a draft reply. |
 
 Implementation, testing, lesson drafting and artwork generation used AI assistance. The source, architecture notes and test commands are available in this repository. See the [engineering notes](../docs/engineering.md).
+
+## Structured English paraphrases
+
+These are edited summaries of the requests and decisions above. They are grouped by topic and do not reproduce the original prompts verbatim.
+
+### Requirements and scope
+
+- Read the assignment brief and turn its requirements into an implementation and verification checklist.
+- Build a responsive, gamified web app for one language pair. Include onboarding, sequential lessons, at least three exercise types, instant feedback, XP, hearts, local-day streaks, a review queue and a useful AI feature.
+
+### Architecture selected by the candidate
+
+- Use Django with vanilla JavaScript, REST endpoints and Django session authentication.
+- Store curriculum content in JSON and learner progress in SQL. Use SQLite locally and PostgreSQL in production.
+- Keep grading and progress updates on the server. Document how lesson unlocking, duplicate requests and local dates are handled.
+
+### Implementation and verification
+
+- Build the complete learning flow, including the demo account and mistake review. Use a key-free MiniLM phrase coach for the demo and document the optional Gemini explanation feature.
+- Run the full course in desktop and phone browser layouts. Verify PostgreSQL and SQLite, concurrent submissions, results, review scheduling and AI retrieval.
+
+### Deployment and submission
+
+- Push the app to a private GitHub repository and prepare a README with local setup, demo access and known limitations.
+- Resolve the Render workspace database limit by passing a dedicated PostgreSQL connection through the hosting environment. Check the public app URL and prepare a recruiter email with the live, source and AI assistance links.

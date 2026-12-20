@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.sqlite3*
+.venv/
+.env
+.env.*
+!.env.example
+staticfiles/
+.ruff_cache/
+.pytest_cache/
+weights/
+node_modules/
+test-results/
+*.log
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,868 @@
+.shell {
+  width: min(1140px, 92%);
+  margin-inline: auto;
+}
+header {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.bar {
+  height: 80px;
+  gap: 3%;
+}
+.bar > a {
+  display: flex;
+}
+nav {
+  display: flex;
+  gap: 5px;
+  margin-right: auto;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 12px 16px;
+  border-radius: 14px;
+  position: relative;
+  white-space: nowrap;
+}
+nav [aria-current],
+nav a:hover {
+  color: var(--blue);
+  background: #ebf3ff;
+}
+.count {
+  color: white;
+  background: #155ad9;
+  min-width: 19px;
+  height: 19px;
+  line-height: 19px;
+  font-size: 11px;
+  border-radius: 30px;
+  text-align: center;
+}
+.stats,
+.account {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+}
+.stats span,
+.red {
+  font: 900 17px/1 var(--heading);
+  gap: 5px;
+  white-space: nowrap;
+}
+.stats svg,
+.red svg,
+.fire svg,
+.ring svg,
+.metrics div:first-child svg {
+  fill: var(--fill);
+  stroke: var(--stroke);
+  stroke-width: 1.7;
+}
+.orange,
+.fire {
+  color: #b34b00;
+  --fill: #ff8b2f;
+  --stroke: #fa6a20;
+}
+.red {
+  color: #ca2944;
+  --fill: #ff5c72;
+  --stroke: #ef3d58;
+}
+.gold,
+.ring,
+.metrics div:first-child {
+  color: #956000;
+  --fill: #ffca2f;
+  --stroke: #eea311;
+}
+.account {
+  gap: 6px;
+}
+.account span {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  background: #e9e3ff;
+  border: 1px solid #d8ceff;
+  color: #5d3eb1;
+  font: 900 18px var(--heading);
+  border-radius: 100%;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.12fr) minmax(307px, 1fr);
+  gap: 28px;
+  margin-block: 32px 70px;
+  align-items: start;
+}
+.banner {
+  background: #c1e7ff url(coast.webp) 70% center / cover no-repeat;
+  border-radius: 25px;
+  padding: 31px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 253px;
+  overflow: hidden;
+}
+.banner h1 {
+  font-size: clamp(32px, 3.2vw, 46px);
+  margin: 12px 0 4px;
+  max-width: 58%;
+  line-height: 1.12;
+}
+.banner p {
+  color: #254569;
+  font-size: 16px;
+  max-width: 55%;
+}
+.banner .primary {
+  margin-top: 21px;
+  min-height: 46px;
+  padding: 12px 21px;
+}
+.path-title {
+  margin: 29px 2px 17px;
+}
+.path-title span,
+.unit-head span,
+.due small {
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 650;
+}
+.unit {
+  padding: 0;
+  margin-bottom: 22px;
+  overflow: hidden;
+}
+.unit-head {
+  padding: 20px 26px 17px;
+  background: #fbfdff;
+  border-bottom: 1px solid var(--line);
+}
+.unit-head h3 {
+  margin-top: 3px;
+}
+.guide {
+  gap: 7px;
+  padding: 9px 13px;
+  font-size: 14px;
+  min-height: 39px;
+  color: var(--blue);
+  border-radius: 11px;
+  white-space: nowrap;
+}
+.dialogue {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.dialogue small {
+  color: var(--blue);
+  font-weight: 750;
+}
+.dialogue b {
+  display: block;
+}
+.dialogue p {
+  font-size: 14px;
+}
+.study-tip {
+  margin-top: 16px;
+  border-radius: 13px;
+  padding: 15px;
+  background: var(--sky);
+  font-size: 14px;
+}
+.mobile-goal {
+  display: none;
+}
+.track {
+  padding: 10px;
+}
+.lesson {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 16px;
+  gap: 18px;
+  text-align: left;
+  border-radius: 16px;
+  border: 1.5px solid transparent;
+}
+.lesson:hover:not(:disabled) {
+  background: #f4f8ff;
+}
+.lesson.next {
+  background: #eff6ff;
+  border-color: #c4dcff;
+}
+.node {
+  display: grid;
+  place-items: center;
+  position: relative;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 17px;
+}
+.lesson + .lesson .node:before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  height: 35px;
+  border-left: 2px dashed #d3deec;
+}
+.next .node {
+  color: white;
+  background: #2169ea;
+  box-shadow: 0 3px 0 #104fbc;
+}
+.done .node {
+  background: #d7f6ec;
+  color: #047e60;
+}
+.locked .node {
+  background: #edf2f8;
+  color: #617893;
+}
+.desc {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+.desc b {
+  font-size: 17px;
+  font-weight: 750;
+}
+.desc small {
+  font-size: 14px;
+  font-weight: 500;
+}
+.locked {
+  color: #5e7088;
+}
+.linked {
+  color: #087356;
+  font-size: 14px;
+  gap: 6px;
+}
+.link {
+  padding: 9px 15px;
+  color: white;
+  background: var(--blue);
+  border-radius: 12px;
+  font-size: 14px;
+}
+aside {
+  display: grid;
+  gap: 20px;
+}
+aside h2 {
+  font-size: 22px;
+}
+.daily {
+  padding: 22px 25px 26px;
+}
+.daily .quiet {
+  margin-right: -7px;
+}
+.goal-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 17px 0 24px;
+}
+.ring {
+  width: 86px;
+  height: 86px;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(#ffb726 var(--p), #f1f4f9 0);
+  border-radius: 100%;
+  flex-shrink: 0;
+}
+.ring span {
+  display: grid;
+  place-items: center;
+  background: white;
+  width: 68px;
+  height: 68px;
+  border-radius: 100%;
+}
+.goal-row strong {
+  font: 900 30px/1.3 var(--heading);
+}
+.goal-row small {
+  font-size: 19px;
+  font-weight: 800;
+}
+.goal-row p {
+  font-size: 14px;
+  margin-top: 3px;
+}
+.weektitle {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 15px;
+  font-size: 15px;
+}
+.fire {
+  font-size: 13px;
+  font-weight: 750;
+  gap: 4px;
+}
+.week {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  font-size: 13px;
+  color: #546983;
+  font-weight: 700;
+}
+.week i {
+  display: grid;
+  place-items: center;
+  background: #f0f4fa;
+  height: 29px;
+  width: 29px;
+  border-radius: 50%;
+  margin-top: 8px;
+}
+.week .hit {
+  background: #ffedd6;
+  color: #b54500;
+}
+.week .hit svg {
+  stroke-width: 3;
+}
+.today {
+  color: var(--blue);
+}
+.today i {
+  outline: 2px solid #1c65d4;
+  outline-offset: 2px;
+}
+.coach-card {
+  background: linear-gradient(118deg, #f4efff, #ece8ff);
+  border-color: #e1dafa;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.coach-card h3,
+.review-card h3 {
+  margin-top: 7px;
+  font-size: 20px;
+}
+.coach-card p,
+.review-card p {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 7px 0 18px;
+}
+.coach-card p {
+  width: 63%;
+  color: #554b78;
+}
+.coach-card .text-btn,
+.coach-card .eyebrow,
+.coach-page .eyebrow {
+  color: #6035ac;
+}
+.coach-card .bird {
+  width: 41%;
+  position: absolute;
+  bottom: 8px;
+  right: 0;
+  transform: rotate(6deg);
+  z-index: -1;
+}
+.review-card .icon {
+  color: var(--blue);
+}
+.review-card h3 {
+  margin-top: 0;
+}
+.page-title {
+  padding: 12px 0 23px;
+}
+.page-title p,
+.info p,
+.review-main p,
+.coach-page p,
+.result p {
+  margin-top: 10px;
+}
+.info,
+.review-main,
+.summary {
+  padding: 29px;
+}
+.info {
+  margin-top: 20px;
+}
+aside .info {
+  margin: 0;
+}
+.due {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+.due:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.due small {
+  white-space: nowrap;
+}
+.due p {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+.review-main .primary {
+  margin-top: 25px;
+}
+.solo {
+  width: min(740px, 92%);
+  margin: 38px auto 80px;
+}
+.coach-page {
+  padding: 36px;
+  background: linear-gradient(122deg, #fff, #f0edff);
+}
+.coach-page .bird {
+  width: 135px;
+  float: right;
+  margin: -10px 0 0 12px;
+}
+.coach-page h1 {
+  margin-top: 10px;
+}
+.coach-page p {
+  max-width: 490px;
+}
+#query {
+  display: flex;
+  gap: 10px;
+  margin: 24px 0 15px;
+  clear: both;
+}
+.chips,
+.tokens,
+.accents,
+.bank {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.chips button,
+.accents button {
+  border: 1px solid #d6dfee;
+  font-size: 14px;
+  font-weight: 600;
+  color: #364b6d;
+  border-radius: 20px;
+  padding: 9px 13px;
+  background: white;
+}
+.phrase {
+  margin-bottom: 16px;
+}
+.phrase h3 {
+  color: #164883;
+  font-size: 23px;
+}
+.phrase .hint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-top: 1px solid var(--line);
+  margin: 16px 0 0;
+  padding-top: 14px;
+}
+progress {
+  height: 13px;
+  border: 0;
+  border-radius: 30px;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  background: #e2eaf6;
+  accent-color: var(--blue);
+}
+progress::-webkit-progress-bar {
+  background: #e2eaf6;
+}
+progress::-webkit-progress-value {
+  background: #246eee;
+  border-radius: 30px;
+  transition: width 0.25s;
+}
+.summary progress {
+  margin: 20px 0 25px;
+}
+@media (max-width: 1090px) {
+  .shell {
+    width: 94%;
+  }
+  .bar {
+    gap: 2%;
+  }
+  nav a {
+    padding: 11px;
+    font-size: 14px;
+  }
+  .stats {
+    gap: 13px;
+  }
+  .layout {
+    gap: 20px;
+  }
+  .banner {
+    padding: 27px;
+    background-position: 68% center;
+    min-height: 234px;
+  }
+  .banner p {
+    max-width: 58%;
+  }
+  .desc small {
+    font-size: 13px;
+  }
+  .lesson {
+    gap: 12px;
+    padding: 15px 10px;
+  }
+  .lesson + .lesson .node:before {
+    height: 32px;
+  }
+  .linked {
+    font-size: 0;
+    gap: 0;
+  }
+  .daily {
+    padding: 19px;
+  }
+}
+@media (max-width: 940px) {
+  .mobile-goal {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding: 12px 14px;
+    white-space: nowrap;
+    border-radius: 15px;
+    background: white;
+    border: 1px solid var(--line);
+    font-size: 13px;
+  }
+  .mobile-goal svg {
+    color: var(--blue);
+  }
+  .mobile-goal progress {
+    height: 8px;
+  }
+  body:has(header) {
+    padding-bottom: calc(74px + env(safe-area-inset-bottom));
+  }
+  nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 8;
+    background: white;
+    border-top: 1px solid #dfe7f4;
+    padding: 6px 10px calc(6px + env(safe-area-inset-bottom));
+    justify-content: space-evenly;
+    box-shadow: 0 -2px 10px #14295208;
+  }
+  nav a {
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 14px;
+    font-size: 12px;
+    min-width: 71px;
+  }
+  .count {
+    position: absolute;
+    top: 1px;
+    right: 10px;
+    min-width: 16px;
+    height: 16px;
+    font-size: 10px;
+    line-height: 16px;
+  }
+  .bar > a {
+    margin-right: auto;
+  }
+  .bar {
+    height: 69px;
+    gap: 20px;
+  }
+  .stats {
+    gap: 18px;
+  }
+  .shell {
+    width: min(720px, 92%);
+  }
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    margin-block: 21px 30px;
+  }
+  .layout aside {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+  .daily {
+    grid-row: span 2;
+  }
+  .banner {
+    background-position: 66% center;
+  }
+  .banner h1 {
+    font-size: 37px;
+  }
+}
+@media (max-width: 700px) {
+  .layout aside {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .daily {
+    padding: 23px;
+  }
+  .coach-card .bird {
+    max-width: 150px;
+  }
+  .banner {
+    min-height: 206px;
+    padding: 22px;
+    background-position: 67% center;
+  }
+  .banner h1 {
+    font-size: 32px;
+  }
+  .banner p {
+    font-size: 14px;
+  }
+  .solo {
+    margin-block: 20px 32px;
+  }
+  .coach-page,
+  .result .panel,
+  .info,
+  .review-main,
+  .summary {
+    padding: 23px;
+  }
+  .coach-page .bird {
+    width: 85px;
+    margin: 0;
+  }
+  .coach-page h1 {
+    font-size: 26px;
+  }
+  .due {
+    gap: 9px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 520px) {
+  .guide {
+    font-size: 12px;
+    padding: 8px;
+    gap: 5px;
+    min-height: 36px;
+  }
+  .bar {
+    gap: 12px;
+    height: 63px;
+  }
+  .bar .stats {
+    gap: 11px;
+  }
+  .stats span {
+    font-size: 14px;
+    gap: 3px;
+  }
+  .bar .stats svg {
+    width: 18px;
+  }
+  .account span {
+    height: 32px;
+    width: 32px;
+    font-size: 15px;
+  }
+  .account .icon {
+    display: none;
+  }
+  .layout {
+    margin-top: 15px;
+  }
+  .banner {
+    border-radius: 18px;
+    padding: 18px 16px 20px;
+    min-height: 188px;
+    background-image:
+      linear-gradient(90deg, #c5eaff 7%, #c5eaffdb 35%, transparent 65%),
+      url(coast.webp);
+    background-position: 64% center;
+  }
+  .banner h1 {
+    font-size: clamp(23px, 6.4vw, 30px);
+    margin-top: 12px;
+  }
+  .banner p {
+    max-width: 55%;
+    font-size: 13px;
+  }
+  .banner .primary {
+    font-size: 13px;
+    padding: 10px 13px;
+    min-height: 41px;
+    margin-top: 15px;
+    gap: 6px;
+  }
+  .path-title {
+    margin: 23px 1px 13px;
+  }
+  .path-title span,
+  .unit-head span,
+  .due small {
+    font-size: 12px;
+  }
+  .unit-head {
+    padding: 15px 16px;
+  }
+  .unit-head h3 {
+    font-size: 18px;
+  }
+  .track {
+    padding: 6px;
+  }
+  .lesson {
+    gap: 10px;
+    padding: 14px 8px;
+    border-radius: 13px;
+  }
+  .desc {
+    gap: 3px;
+  }
+  .desc b {
+    font-size: 15px;
+  }
+  .desc small {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .node {
+    width: 38px;
+    height: 38px;
+    border-radius: 13px;
+  }
+  .node svg {
+    width: 20px;
+  }
+  .lesson + .lesson .node:before {
+    height: 29px;
+  }
+  .link {
+    font-size: 12px;
+    padding: 8px 10px;
+    white-space: nowrap;
+  }
+  .link svg {
+    display: none;
+  }
+  .chips {
+    gap: 7px;
+  }
+  .chips button {
+    font-size: 13px;
+  }
+  .coach-page p {
+    font-size: 15px;
+  }
+  .coach-page .bird {
+    width: 68px;
+  }
+  .coach-page h1 {
+    font-size: 23px;
+  }
+  #query .primary {
+    padding: 12px 15px;
+  }
+  nav {
+    gap: 1px;
+  }
+  nav a {
+    padding: 5px 7px;
+  }
+}
+@media (max-width: 370px) {
+  .guide svg {
+    display: none;
+  }
+  .bar .stats {
+    gap: 6px;
+  }
+  .bar {
+    gap: 7px;
+  }
+  .stats span {
+    font-size: 13px;
+  }
+  .banner {
+    background-position: 61% center;
+  }
+  .desc small {
+    display: none;
+  }
+  .lesson {
+    min-height: 75px;
+  }
+  .path-title h2 {
+    font-size: 19px;
+  }
+  .unit-head span {
+    font-size: 11px;
+  }
+  .coach-page .bird {
+    display: none;
+  }
+  .week i {
+    width: 25px;
+    height: 25px;
+  }
+  .daily {
+    padding: 18px;
+  }
+  .goal-row {
+    gap: 12px;
+  }
+  .goal-row strong {
+    font-size: 23px;
+  }
+  .goal-row small {
+    font-size: 16px;
+  }
+  .goal-row p {
+    font-size: 13px;
+  }
+}

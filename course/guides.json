@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "Meet your classmate",
+    "tip": "When you introduce yourself, use me llamo. When you ask the other person, switch to te llamas.",
+    "lines": [
+      ["Ana", "¡Hola! Buenos días.", "Hello! Good morning."],
+      ["Leo", "¡Hola! ¿Cómo te llamas?", "Hello! What’s your name?"],
+      ["Ana", "Me llamo Ana. ¿Y tú?", "My name is Ana. And you?"],
+      ["Leo", "Me llamo Leo. Mucho gusto.", "My name is Leo. Nice to meet you."],
+      ["Ana", "¡Hasta luego!", "See you later!"],
+      ["Leo", "¡Adiós!", "Goodbye!"]
+    ]
+  },
+  {
+    "scene": "Stop at a café",
+    "tip": "Add por favor to a request. Use con if you want something with your order and sin if you want it without.",
+    "lines": [
+      ["Leo", "Un café con leche, por favor.", "A coffee with milk, please."],
+      ["Server", "¿Con azúcar?", "With sugar?"],
+      ["Leo", "Sin azúcar, gracias.", "Without sugar, thanks."],
+      ["Leo", "La cuenta, por favor.", "The bill, please."],
+      ["Server", "Son dos euros.", "That’s two euros."],
+      ["Leo", "¿Dónde está la estación?", "Where is the station?"],
+      ["Server", "A la derecha.", "To the right."]
+    ]
+  },
+  {
+    "scene": "Make plans after class",
+    "tip": "Use a la with a feminine place, as in a la playa. With a masculine place, a and el join to form al, as in al parque.",
+    "lines": [
+      ["Ana", "¿Cómo estás?", "How are you?"],
+      ["Leo", "Estoy bien. ¿Y tú?", "I’m fine. And you?"],
+      ["Ana", "Muy bien. Tengo una clase de español.", "Very well. I have a Spanish class."],
+      ["Leo", "¿Vamos a la playa mañana?", "Shall we go to the beach tomorrow?"],
+      ["Ana", "¡Sí! ¡Hasta mañana!", "Yes! See you tomorrow!"]
+    ]
+  }
+]

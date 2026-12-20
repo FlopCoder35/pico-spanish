@@ -1,0 +1,638 @@
+[
+  {
+    "title": "First encounters",
+    "lessons": [
+      {
+        "id": "hello",
+        "title": "Hello & goodbye",
+        "icon": "hand",
+        "description": "Greet someone and say goodbye.",
+        "exercises": [
+          {
+            "id": "hello-1",
+            "kind": "choice",
+            "prompt": "Hello",
+            "answer": "Hola",
+            "note": "The h in hola is silent. Say “OH-lah”.",
+            "options": [
+              "Hola",
+              "Gracias",
+              "Adiós",
+              "Por favor"
+            ]
+          },
+          {
+            "id": "hello-2",
+            "kind": "choice",
+            "prompt": "Good morning",
+            "answer": "Buenos días",
+            "note": "Día is masculine, so use buenos even though día ends in a.",
+            "options": [
+              "Buenos días",
+              "Buenas noches",
+              "Hasta luego",
+              "Gracias"
+            ]
+          },
+          {
+            "id": "hello-3",
+            "kind": "blank",
+            "prompt": "Good night  ·  Buenas ___",
+            "answer": "noches",
+            "note": "Noche is feminine. The greeting uses the plural, buenas noches.",
+            "options": [
+              "noches",
+              "días",
+              "gracias",
+              "hola"
+            ]
+          },
+          {
+            "id": "hello-4",
+            "kind": "build",
+            "prompt": "Hello, good morning",
+            "answer": "Hola buenos días",
+            "note": "Say hola first, then add the time-of-day greeting.",
+            "options": [
+              "Hola",
+              "buenos",
+              "días",
+              "noches",
+              "hasta"
+            ]
+          },
+          {
+            "id": "hello-5",
+            "kind": "type",
+            "prompt": "Goodbye",
+            "answer": "Adiós",
+            "note": "Write the accent on ó in adiós. It marks the stressed syllable."
+          }
+        ]
+      },
+      {
+        "id": "names",
+        "title": "Nice to meet you",
+        "icon": "messages-square",
+        "description": "Introduce yourself to a new classmate.",
+        "exercises": [
+          {
+            "id": "names-1",
+            "kind": "choice",
+            "prompt": "My name is Ana",
+            "answer": "Me llamo Ana",
+            "note": "Me llamo literally means “I call myself”.",
+            "options": [
+              "Me llamo Ana",
+              "Soy de España",
+              "Hasta mañana",
+              "Gracias, Ana"
+            ]
+          },
+          {
+            "id": "names-2",
+            "kind": "blank",
+            "prompt": "What’s your name?  ·  ¿Cómo te ___?",
+            "answer": "llamas",
+            "note": "Use te llamas when asking one person informally.",
+            "options": [
+              "llamas",
+              "llamo",
+              "soy",
+              "eres"
+            ]
+          },
+          {
+            "id": "names-3",
+            "kind": "choice",
+            "prompt": "Nice to meet you",
+            "answer": "Mucho gusto",
+            "note": "Mucho gusto literally means “much pleasure”.",
+            "options": [
+              "Mucho gusto",
+              "Buenas noches",
+              "Me llamo Luis",
+              "Por favor"
+            ]
+          },
+          {
+            "id": "names-4",
+            "kind": "build",
+            "prompt": "Hello, my name is Nico",
+            "answer": "Hola me llamo Nico",
+            "note": "Me goes immediately before llamo.",
+            "options": [
+              "Hola",
+              "me",
+              "llamo",
+              "Nico",
+              "te",
+              "llamas"
+            ]
+          },
+          {
+            "id": "names-5",
+            "kind": "type",
+            "prompt": "Nice to meet you",
+            "answer": "Mucho gusto",
+            "note": "Gusto is masculine, so use mucho."
+          }
+        ]
+      },
+      {
+        "id": "polite",
+        "title": "Please & thank you",
+        "icon": "heart-handshake",
+        "description": "Use everyday courtesies.",
+        "exercises": [
+          {
+            "id": "polite-1",
+            "kind": "choice",
+            "prompt": "Thank you",
+            "answer": "Gracias",
+            "note": "Gracias works in both formal and informal settings.",
+            "options": [
+              "Gracias",
+              "Hola",
+              "De nada",
+              "Perdón"
+            ]
+          },
+          {
+            "id": "polite-2",
+            "kind": "choice",
+            "prompt": "Please",
+            "answer": "Por favor",
+            "note": "Por favor can go before or after a request.",
+            "options": [
+              "Por favor",
+              "Mucho gusto",
+              "Buenas noches",
+              "De nada"
+            ]
+          },
+          {
+            "id": "polite-3",
+            "kind": "blank",
+            "prompt": "You’re welcome  ·  De ___",
+            "answer": "nada",
+            "note": "De nada is a common response to gracias.",
+            "options": [
+              "nada",
+              "favor",
+              "gusto",
+              "días"
+            ]
+          },
+          {
+            "id": "polite-4",
+            "kind": "build",
+            "prompt": "Yes, thank you very much",
+            "answer": "Sí muchas gracias",
+            "note": "Use muchas with the feminine plural gracias.",
+            "options": [
+              "Sí",
+              "muchas",
+              "gracias",
+              "mucho",
+              "no"
+            ]
+          },
+          {
+            "id": "polite-5",
+            "kind": "type",
+            "prompt": "Please",
+            "answer": "Por favor",
+            "note": "Por favor is always written as two words."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Around town",
+    "lessons": [
+      {
+        "id": "cafe",
+        "title": "At the café",
+        "icon": "coffee",
+        "description": "Order a drink and ask for the bill.",
+        "exercises": [
+          {
+            "id": "cafe-1",
+            "kind": "choice",
+            "prompt": "A coffee",
+            "answer": "Un café",
+            "note": "Café means both the drink and the place.",
+            "options": [
+              "Un café",
+              "Una mesa",
+              "La leche",
+              "Una cuenta"
+            ]
+          },
+          {
+            "id": "cafe-2",
+            "kind": "choice",
+            "prompt": "Milk",
+            "answer": "Leche",
+            "note": "Leche is feminine. With the article it becomes la leche.",
+            "options": [
+              "Leche",
+              "Pan",
+              "Té",
+              "Azúcar"
+            ]
+          },
+          {
+            "id": "cafe-3",
+            "kind": "blank",
+            "prompt": "Coffee with milk  ·  Café ___ leche",
+            "answer": "con",
+            "note": "Con means with. Sin means without.",
+            "options": [
+              "con",
+              "de",
+              "sin",
+              "en"
+            ]
+          },
+          {
+            "id": "cafe-4",
+            "kind": "build",
+            "prompt": "A coffee, please",
+            "answer": "Un café por favor",
+            "note": "In a café a noun followed by por favor is enough to order.",
+            "options": [
+              "Un",
+              "café",
+              "por",
+              "favor",
+              "una",
+              "sin"
+            ]
+          },
+          {
+            "id": "cafe-5",
+            "kind": "type",
+            "prompt": "The bill",
+            "answer": "La cuenta",
+            "note": "Use la with cuenta. Add por favor when asking for the bill."
+          }
+        ]
+      },
+      {
+        "id": "market",
+        "title": "At the market",
+        "icon": "shopping-basket",
+        "description": "Ask prices and buy fruit.",
+        "exercises": [
+          {
+            "id": "market-1",
+            "kind": "choice",
+            "prompt": "An apple",
+            "answer": "Una manzana",
+            "note": "Use una for one feminine noun like manzana.",
+            "options": [
+              "Una manzana",
+              "Una naranja",
+              "Un limón",
+              "El pan"
+            ]
+          },
+          {
+            "id": "market-2",
+            "kind": "choice",
+            "prompt": "How much does it cost?",
+            "answer": "¿Cuánto cuesta?",
+            "note": "Cuesta asks about the price of one item.",
+            "options": [
+              "¿Cuánto cuesta?",
+              "¿Cómo te llamas?",
+              "¿Dónde está?",
+              "¿Qué tal?"
+            ]
+          },
+          {
+            "id": "market-3",
+            "kind": "blank",
+            "prompt": "Two oranges  ·  Dos ___",
+            "answer": "naranjas",
+            "note": "After dos, add s to naranja to make it plural.",
+            "options": [
+              "naranjas",
+              "naranja",
+              "manzana",
+              "limón"
+            ]
+          },
+          {
+            "id": "market-4",
+            "kind": "build",
+            "prompt": "I want two apples",
+            "answer": "Quiero dos manzanas",
+            "note": "Quiero means I want. Spanish can leave out yo.",
+            "options": [
+              "Quiero",
+              "dos",
+              "manzanas",
+              "naranjas",
+              "una"
+            ]
+          },
+          {
+            "id": "market-5",
+            "kind": "type",
+            "prompt": "Bread",
+            "answer": "Pan",
+            "note": "Pan means bread. El pan means the bread."
+          }
+        ]
+      },
+      {
+        "id": "directions",
+        "title": "Finding your way",
+        "icon": "map-pin",
+        "description": "Ask for directions in a new city.",
+        "exercises": [
+          {
+            "id": "directions-1",
+            "kind": "choice",
+            "prompt": "Where is the station?",
+            "answer": "¿Dónde está la estación?",
+            "note": "Use está to locate one place or object.",
+            "options": [
+              "¿Dónde está la estación?",
+              "¿Cuánto cuesta?",
+              "¿Cómo estás?",
+              "¿Dónde está el hotel?"
+            ]
+          },
+          {
+            "id": "directions-2",
+            "kind": "choice",
+            "prompt": "To the left",
+            "answer": "A la izquierda",
+            "note": "Izquierda means left. Derecha means right.",
+            "options": [
+              "A la izquierda",
+              "A la derecha",
+              "Todo recto",
+              "Al lado"
+            ]
+          },
+          {
+            "id": "directions-3",
+            "kind": "blank",
+            "prompt": "To the right  ·  A la ___",
+            "answer": "derecha",
+            "note": "Use a la derecha to indicate direction.",
+            "options": [
+              "derecha",
+              "izquierda",
+              "calle",
+              "estación"
+            ]
+          },
+          {
+            "id": "directions-4",
+            "kind": "build",
+            "prompt": "Where is the museum?",
+            "answer": "Dónde está el museo",
+            "note": "Museo is masculine, so it takes el.",
+            "options": [
+              "Dónde",
+              "está",
+              "el",
+              "museo",
+              "la",
+              "estación"
+            ]
+          },
+          {
+            "id": "directions-5",
+            "kind": "type",
+            "prompt": "The station",
+            "answer": "La estación",
+            "note": "Nouns ending in -ción are usually feminine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Campus life",
+    "lessons": [
+      {
+        "id": "campus",
+        "title": "In the classroom",
+        "icon": "graduation-cap",
+        "description": "Talk about what you study.",
+        "exercises": [
+          {
+            "id": "campus-1",
+            "kind": "choice",
+            "prompt": "I study Spanish",
+            "answer": "Estudio español",
+            "note": "Estudio already tells us the speaker is talking about themselves.",
+            "options": [
+              "Estudio español",
+              "Hablo inglés",
+              "Tengo un libro",
+              "Me llamo Ana"
+            ]
+          },
+          {
+            "id": "campus-2",
+            "kind": "choice",
+            "prompt": "A book",
+            "answer": "Un libro",
+            "note": "Libro is masculine. Use un for a book.",
+            "options": [
+              "Un libro",
+              "Una mesa",
+              "Un café",
+              "Una clase"
+            ]
+          },
+          {
+            "id": "campus-3",
+            "kind": "blank",
+            "prompt": "I have a class  ·  ___ una clase",
+            "answer": "Tengo",
+            "note": "Tengo is the first-person form of tener, to have.",
+            "options": [
+              "Tengo",
+              "Tienes",
+              "Soy",
+              "Estoy"
+            ]
+          },
+          {
+            "id": "campus-4",
+            "kind": "build",
+            "prompt": "I have a Spanish book",
+            "answer": "Tengo un libro de español",
+            "note": "Use de to link a textbook to its subject.",
+            "options": [
+              "Tengo",
+              "un",
+              "libro",
+              "de",
+              "español",
+              "una",
+              "clase"
+            ]
+          },
+          {
+            "id": "campus-5",
+            "kind": "type",
+            "prompt": "The class",
+            "answer": "La clase",
+            "note": "Clase is feminine despite ending in e."
+          }
+        ]
+      },
+      {
+        "id": "friends",
+        "title": "Making friends",
+        "icon": "users",
+        "description": "Chat with someone after class.",
+        "exercises": [
+          {
+            "id": "friends-1",
+            "kind": "choice",
+            "prompt": "How are you?",
+            "answer": "¿Cómo estás?",
+            "note": "Estás is the informal you form of estar.",
+            "options": [
+              "¿Cómo estás?",
+              "¿Cómo te llamas?",
+              "¿Dónde está?",
+              "¿Qué hora es?"
+            ]
+          },
+          {
+            "id": "friends-2",
+            "kind": "choice",
+            "prompt": "I’m fine",
+            "answer": "Estoy bien",
+            "note": "Use estar to describe how you feel right now.",
+            "options": [
+              "Estoy bien",
+              "Soy de aquí",
+              "Hasta luego",
+              "Tengo clase"
+            ]
+          },
+          {
+            "id": "friends-3",
+            "kind": "blank",
+            "prompt": "And you?  ·  ¿Y ___?",
+            "answer": "tú",
+            "note": "Tú with an accent means you. Tu without one means your.",
+            "options": [
+              "tú",
+              "yo",
+              "él",
+              "ella"
+            ]
+          },
+          {
+            "id": "friends-4",
+            "kind": "build",
+            "prompt": "I speak a little Spanish",
+            "answer": "Hablo un poco de español",
+            "note": "Un poco de means a little of.",
+            "options": [
+              "Hablo",
+              "un",
+              "poco",
+              "de",
+              "español",
+              "tengo",
+              "una"
+            ]
+          },
+          {
+            "id": "friends-5",
+            "kind": "type",
+            "prompt": "I’m fine",
+            "answer": "Estoy bien",
+            "note": "Bien describes how you feel."
+          }
+        ]
+      },
+      {
+        "id": "plans",
+        "title": "Weekend plans",
+        "icon": "calendar-days",
+        "description": "Plan a day out with friends.",
+        "exercises": [
+          {
+            "id": "plans-1",
+            "kind": "choice",
+            "prompt": "Tomorrow",
+            "answer": "Mañana",
+            "note": "Mañana on its own often means tomorrow. La mañana means the morning.",
+            "options": [
+              "Mañana",
+              "Hoy",
+              "Ayer",
+              "Ahora"
+            ]
+          },
+          {
+            "id": "plans-2",
+            "kind": "choice",
+            "prompt": "The beach",
+            "answer": "La playa",
+            "note": "Use la with playa.",
+            "options": [
+              "La playa",
+              "La clase",
+              "La calle",
+              "La mesa"
+            ]
+          },
+          {
+            "id": "plans-3",
+            "kind": "blank",
+            "prompt": "Let’s go to the park  ·  Vamos ___ parque",
+            "answer": "al",
+            "note": "A and el contract to al before a masculine singular noun.",
+            "options": [
+              "al",
+              "a la",
+              "de",
+              "con"
+            ]
+          },
+          {
+            "id": "plans-4",
+            "kind": "build",
+            "prompt": "Tomorrow we’re going to the beach",
+            "answer": "Mañana vamos a la playa",
+            "note": "Playa is feminine, so a la stays as two words.",
+            "options": [
+              "Mañana",
+              "vamos",
+              "a",
+              "la",
+              "playa",
+              "al",
+              "parque"
+            ]
+          },
+          {
+            "id": "plans-5",
+            "kind": "type",
+            "prompt": "See you tomorrow",
+            "answer": "Hasta mañana",
+            "note": "Hasta means until. This is a friendly way to say goodbye."
+          }
+        ]
+      }
+    ]
+  }
+]

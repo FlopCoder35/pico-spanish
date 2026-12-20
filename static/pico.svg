@@ -1,0 +1,6 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<path fill="#1261e7" d="M30 12C29-1 45-2 37 8C50 2 51 10 39 13C52 16 59 24 59 39C59 52 47 61 31 61S4 50 4 38C4 24 14 13 30 12Z"/>
+<path fill="#fff5e3" d="M8 40Q12 24 31 38Q48 24 56 41Q54 57 31 57Q10 57 8 40"/>
+<g fill="#142a52"><ellipse cx="21" cy="32" rx="3.4" ry="5"/><ellipse cx="42" cy="32" rx="3.4" ry="5"/></g>
+<path fill="#ff8626" d="M23 41Q32 52 40 41L31 37Z"/><path fill="#ffbd30" d="M22 41Q31 30 41 41Z"/>
+</svg>

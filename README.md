@@ -100,9 +100,9 @@ To repeat the walkthrough with WebKit, run `npx playwright install webkit` and s
 
 ## Deploy with Render
 
-1. In the [Render dashboard](https://dashboard.render.com/), select **New → Blueprint** and connect the GitHub repository and its `main` branch. Give Render's GitHub integration access to the private repository.
-2. Review [render.yaml](render.yaml). It defines a free Python web service and a free PostgreSQL database in Singapore. Confirm both plans and then deploy.
-3. The build installs dependencies, prepares MiniLM and collects static assets. The service runs migrations and starts Gunicorn. Render supplies the database URL and host, and generates a secret key. Set the optional Gemini key in the web service environment.
+1. Create a dedicated PostgreSQL database for Pico. For instance, create a Free project in the [Neon console](https://console.neon.tech/), choose **Connect** and copy the direct PostgreSQL connection string, including its SSL options.
+2. In the [Render dashboard](https://dashboard.render.com/), select **New → Blueprint** and choose this repository and the `main` branch. [render.yaml](render.yaml) creates one free Python web service in Singapore. Paste the connection string into the `DATABASE_URL` field and deploy.
+3. If you already synced this Blueprint, set `DATABASE_URL` under the web service’s **Environment** tab and choose **Save, rebuild, and deploy**. Render prompts for that secret during initial Blueprint creation. The build prepares MiniLM and collects static assets. The start command runs migrations and starts Gunicorn. Render supplies the hostname and generates the Django secret key. Set the optional Gemini key in the web service environment.
 4. Open the assigned HTTPS URL in a private window. Check `/health/`, sign in with the demo and confirm that **AI Coach** reports **MiniLM**.
 
 Run `python tests/check_deployment.py https://YOUR-SERVICE.onrender.com` against your own deployment with the actual HTTPS URL. This creates one isolated demo session, checks a static asset and CSRF, corrects a mistake, confirms server-side XP and hearts, runs a real MiniLM query and signs out. It exits with a non-zero status if a check fails.
@@ -115,7 +115,7 @@ For another host, use the commands from `render.yaml` and supply environment var
 - AI Coach retrieves phrases from the curated set. Out-of-scope queries may return imperfect matches. Spanish playback depends on browser and OS voices. AI explanations may be inaccurate.
 - No email recovery or cross-device sync for demo accounts. Personal accounts retain progress. The deployment purges demo users over 14 days old at service startup.
 - Request limits and explanation caching are per process. This deployment uses one Gunicorn worker. A multi-worker deployment should use a shared cache.
-- [Free Render services](https://render.com/docs/free) can sleep when idle. Free Render PostgreSQL databases expire after 30 days. Back up or migrate progress before expiry.
+- [Free Render services](https://render.com/docs/free) can sleep when idle. Database availability and quotas depend on your PostgreSQL provider.
 
 ## Credits and AI use
 
